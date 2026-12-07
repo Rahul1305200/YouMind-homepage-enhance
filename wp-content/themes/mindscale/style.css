@@ -1,0 +1,22 @@
+/*
+Theme Name: MindScale
+Theme URI: https://youmind.org/
+Author: YouMind
+Author URI: https://youmind.org/
+Description: MindScale is a clean, scalable, modern WordPress theme built for performance and full Elementor + Gutenberg compatibility. All design tokens (colors, typography, layout) are controlled from the MindScale admin panel and exposed as CSS variables so the entire site stays consistent and easy to scale.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.6
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: mindscale
+Tags: custom-menu, custom-logo, featured-images, theme-options, threaded-comments, translation-ready, block-styles, wide-blocks, full-width-template
+*/
+
+/*
+ * NOTE: All visual styling lives in /assets/css/main.css and is generated
+ * dynamically (CSS variables) by the MindScale Core plugin based on the
+ * settings the admin chooses in MindScale Theme Options. This file only
+ * holds the WordPress theme metadata above.
+ */

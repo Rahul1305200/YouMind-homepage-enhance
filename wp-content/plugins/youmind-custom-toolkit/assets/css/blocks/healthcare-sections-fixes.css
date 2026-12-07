@@ -1,0 +1,155 @@
+html body .wp-block-youmind-toolkit-healthcare-pilot.ymct-healthcare-pilot.alignfull.ymct-spaced.ymct-spaced,
+html body .wp-block-youmind-toolkit-healthcare-safety.ymct-healthcare-safety.alignfull.ymct-spaced.ymct-spaced,
+html body .wp-block-youmind-toolkit-healthcare-evidence.ymct-healthcare-evidence.alignfull.ymct-spaced.ymct-spaced {
+	margin-top: 0 !important;
+	margin-bottom: 0 !important;
+	padding-top: 0 !important;
+	padding-bottom: 0 !important;
+	padding-block-start: 0 !important;
+	padding-block-end: 0 !important;
+}
+
+.entry-content > .wp-block-youmind-toolkit-healthcare-pilot,
+.entry-content > .wp-block-youmind-toolkit-healthcare-safety,
+.entry-content > .wp-block-youmind-toolkit-healthcare-evidence {
+	margin-top: 0 !important;
+	margin-bottom: 0 !important;
+	padding-left: 0 !important;
+	padding-right: 0 !important;
+}
+
+.editor-styles-wrapper .ymct-healthcare-editor-preview,
+.editor-styles-wrapper .ymct-healthcare-editor-preview > .components-disabled,
+.editor-styles-wrapper .ymct-healthcare-editor-preview > .components-disabled > div {
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.editor-styles-wrapper .ymct-healthcare-editor-preview :is(.ymct-healthcare-pilot, .ymct-healthcare-safety, .ymct-healthcare-evidence) {
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.ymct-healthcare-editor-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 12px;
+}
+
+.ymct-healthcare-editor-actions .components-button {
+	flex: 1 1 auto;
+	justify-content: center;
+}
+
+/* Uploaded icons are optional; existing numbered cards keep their layout. */
+.ymct-healthcare-pilot .hcp-number--image { background: transparent; border-radius: 0; }
+.ymct-healthcare-pilot .hcp-number--image img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.ymct-healthcare-pilot--icons .hcp-section {
+	background: linear-gradient(180deg,var(--ymct-c-white,#fff),var(--ymct-c-sky,#cfeffb) 93.3%);
+	padding-top: var(--ymct-pad-top-d,90px);
+	padding-bottom: var(--ymct-pad-bottom-d,90px);
+}
+.ymct-healthcare-pilot--icons .hcp-step {
+	display: grid; grid-template-columns: minmax(0,1fr); gap: 24px; padding: 24px;
+	border: 0; border-radius: 20px; background: var(--ymct-c-white,#fff);
+	box-shadow: inset 0 0 0 1px var(--ymct-c-grey-100,#f2f2f2);
+}
+.ymct-healthcare-pilot--icons .hcp-number--image { width: 64px; height: 64px; padding: 8px; }
+.ymct-healthcare-pilot--icons .hcp-step > div { display: flex; flex-direction: column; gap: var(--ymct-space-22,22px); }
+.ymct-healthcare-pilot--icons .hcp-step p { margin: 0; }
+.ymct-measure-cards.ymct-profile-comparison .mc-card--platform a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+@media(max-width:1199px) {
+	.ymct-healthcare-pilot--icons .hcp-section { padding-top: var(--ymct-pad-top-t,60px); padding-bottom: var(--ymct-pad-bottom-t,60px); }
+}
+@media(max-width:767px) {
+	.ymct-healthcare-pilot--icons .hcp-section { padding-top: var(--ymct-pad-top-m,60px); padding-bottom: var(--ymct-pad-bottom-m,60px); }
+	.ymct-healthcare-pilot--icons .hcp-step { padding: 20px; gap: 18px; }
+	.ymct-healthcare-pilot--icons .hcp-number--image { width: 56px; height: 56px; }
+	.ymct-healthcare-pilot--icons .hcp-step > div { gap: 14px; }
+}
+
+/* Let reusable odd-length step sets end with one balanced full-width card. */
+.ymct-healthcare-pilot .hcp-step:last-child:nth-child(odd) {
+	grid-column: 1 / -1;
+}
+
+.ymct-healthcare-evidence .hce-section {
+	background: linear-gradient(180deg, var(--ymct-c-white), var(--ymct-c-sky) 93.305%) !important;
+	color: var(--ymct-c-ink) !important;
+}
+
+.ymct-healthcare-evidence .hce-container {
+	background: linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(236, 247, 249, 0.82)) !important;
+	border-color: var(--ymct-c-ink-a10) !important;
+	box-shadow: 0 18px 48px rgba(3, 23, 40, 0.05) !important;
+}
+
+.ymct-healthcare-evidence .hce-container h2 {
+	color: var(--ymct-c-ink-black) !important;
+}
+
+.ymct-healthcare-evidence .hce-container > p {
+	color: var(--ymct-c-ink-a70) !important;
+}
+
+.ymct-healthcare-evidence .hce-label {
+	background: var(--ymct-c-ink-a6) !important;
+	border-color: var(--ymct-c-ink-a10) !important;
+	color: var(--ymct-c-ink-a70) !important;
+}
+
+@media (min-width: 1024px) {
+	:is(.ymct-healthcare-pilot, .ymct-healthcare-safety, .ymct-healthcare-evidence).ymct-pad-top-d > :is(.hcp-section, .hcs-section, .hce-section) { padding-top: var(--ymct-pad-top-d) !important; }
+	:is(.ymct-healthcare-pilot, .ymct-healthcare-safety, .ymct-healthcare-evidence).ymct-pad-right-d > :is(.hcp-section, .hcs-section, .hce-section) { padding-right: var(--ymct-pad-right-d) !important; }
+	:is(.ymct-healthcare-pilot, .ymct-healthcare-safety, .ymct-healthcare-evidence).ymct-pad-bottom-d > :is(.hcp-section, .hcs-section, .hce-section) { padding-bottom: var(--ymct-pad-bottom-d) !important; }
+	:is(.ymct-healthcare-pilot, .ymct-healthcare-safety, .ymct-healthcare-evidence).ymct-pad-left-d > :is(.hcp-section, .hcs-section, .hce-section) { padding-left: var(--ymct-pad-left-d) !important; }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+	:is(.ymct-healthcare-pilot, .ymct-healthcare-safety, .ymct-healthcare-evidence).ymct-pad-top-t > :is(.hcp-section, .hcs-section, .hce-section) { padding-top: var(--ymct-pad-top-t) !important; }
+	:is(.ymct-healthcare-pilot, .ymct-healthcare-safety, .ymct-healthcare-evidence).ymct-pad-right-t > :is(.hcp-section, .hcs-section, .hce-section) { padding-right: var(--ymct-pad-right-t) !important; }
+	:is(.ymct-healthcare-pilot, .ymct-healthcare-safety, .ymct-healthcare-evidence).ymct-pad-bottom-t > :is(.hcp-section, .hcs-section, .hce-section) { padding-bottom: var(--ymct-pad-bottom-t) !important; }
+	:is(.ymct-healthcare-pilot, .ymct-healthcare-safety, .ymct-healthcare-evidence).ymct-pad-left-t > :is(.hcp-section, .hcs-section, .hce-section) { padding-left: var(--ymct-pad-left-t) !important; }
+}
+
+@media (max-width: 767px) {
+	.ymct-healthcare-pilot .hcp-step:last-child:nth-child(odd) {
+		grid-column: auto;
+	}
+
+	:is(.ymct-healthcare-pilot, .ymct-healthcare-safety, .ymct-healthcare-evidence).ymct-pad-top-m > :is(.hcp-section, .hcs-section, .hce-section) { padding-top: var(--ymct-pad-top-m) !important; }
+	:is(.ymct-healthcare-pilot, .ymct-healthcare-safety, .ymct-healthcare-evidence).ymct-pad-right-m > :is(.hcp-section, .hcs-section, .hce-section) { padding-right: var(--ymct-pad-right-m) !important; }
+	:is(.ymct-healthcare-pilot, .ymct-healthcare-safety, .ymct-healthcare-evidence).ymct-pad-bottom-m > :is(.hcp-section, .hcs-section, .hce-section) { padding-bottom: var(--ymct-pad-bottom-m) !important; }
+	:is(.ymct-healthcare-pilot, .ymct-healthcare-safety, .ymct-healthcare-evidence).ymct-pad-left-m > :is(.hcp-section, .hcs-section, .hce-section) { padding-left: var(--ymct-pad-left-m) !important; }
+}
+
+/* Shared Information Card background variants. */
+.ymct-information-card.ymct-info-card--soft .hce-section {
+	background: linear-gradient(180deg, var(--ymct-c-white), var(--ymct-c-x-f3fffe)) !important;
+}
+
+.ymct-information-card.ymct-info-card--white .hce-section {
+	background: var(--ymct-c-white) !important;
+}
+
+@media (min-width: 1024px) {
+	body .ymct-information-card > .hce-section {
+		padding-top: var(--ymct-pad-top-d) !important;
+		padding-bottom: var(--ymct-pad-bottom-d) !important;
+	}
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+	body .ymct-information-card > .hce-section {
+		padding-top: var(--ymct-pad-top-t) !important;
+		padding-bottom: var(--ymct-pad-bottom-t) !important;
+	}
+}
+
+@media (max-width: 767px) {
+	body .ymct-information-card > .hce-section {
+		padding-top: var(--ymct-pad-top-m) !important;
+		padding-bottom: var(--ymct-pad-bottom-m) !important;
+	}
+}

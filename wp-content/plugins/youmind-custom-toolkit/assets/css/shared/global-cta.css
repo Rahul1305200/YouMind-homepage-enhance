@@ -1,0 +1,112 @@
+/**
+ * Reusable YouMind CTA component.
+ * All geometry, typography and colours come from the global design tokens.
+ */
+body .ymct-global-cta {
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: space-between !important;
+	gap: var(--ymct-cta-gap) !important;
+	width: max-content !important;
+	max-width: 100% !important;
+	min-height: 0 !important;
+	height: auto !important;
+	margin: 0 !important;
+	padding: var(--ymct-cta-pad) !important;
+	border: 0 !important;
+	border-radius: var(--ymct-cta-radius) !important;
+	box-shadow: none !important;
+	font-family: var(--ymct-font) !important;
+	text-decoration: none !important;
+	text-transform: none !important;
+	flex-shrink: 0 !important;
+}
+
+body .ymct-global-cta--primary {
+	background: var(--ymct-cta-primary-bg) !important;
+	color: var(--ymct-cta-primary-fg) !important;
+}
+
+body .ymct-global-cta--secondary {
+	background: var(--ymct-cta-secondary-bg) !important;
+	box-shadow: var(--ymct-cta-ring) !important;
+	color: var(--ymct-cta-secondary-fg) !important;
+}
+
+body .ymct-global-cta--light {
+	background: var(--ymct-cta-light-bg) !important;
+	box-shadow: var(--ymct-cta-ring) !important;
+	color: var(--ymct-cta-secondary-fg) !important;
+}
+
+body .ymct-global-cta__label {
+	display: block !important;
+	width: auto !important;
+	height: auto !important;
+	min-width: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	border: 0 !important;
+	border-radius: 0 !important;
+	background: transparent !important;
+	font-family: var(--ymct-font) !important;
+	font-size: var(--ymct-cta-size) !important;
+	font-weight: var(--ymct-cta-weight) !important;
+	line-height: var(--ymct-cta-lh) !important;
+	letter-spacing: var(--ymct-cta-ls) !important;
+	color: inherit !important;
+	text-align: left !important;
+	white-space: normal !important;
+}
+
+body .ymct-global-cta__icon {
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	width: var(--ymct-cta-circle) !important;
+	height: var(--ymct-cta-circle) !important;
+	min-width: var(--ymct-cta-circle) !important;
+	min-height: var(--ymct-cta-circle) !important;
+	max-width: var(--ymct-cta-circle) !important;
+	max-height: var(--ymct-cta-circle) !important;
+	padding: 0 !important;
+	border: 0 !important;
+	border-radius: var(--ymct-cta-radius) !important;
+	background: var(--ymct-cta-circle-bg) !important;
+	box-shadow: none !important;
+	color: var(--ymct-c-ink-charcoal) !important;
+	overflow: hidden !important;
+	flex: none !important;
+}
+
+body .ymct-global-cta--secondary .ymct-global-cta__icon {
+	background: var(--ymct-cta-glass-bg) !important;
+	box-shadow: var(--ymct-cta-ring) !important;
+	-webkit-backdrop-filter: var(--ymct-cta-glass-blur) !important;
+	backdrop-filter: var(--ymct-cta-glass-blur) !important;
+}
+
+body .ymct-global-cta--light .ymct-global-cta__icon {
+	background: var(--ymct-c-brand-deep) !important;
+	color: var(--ymct-c-white) !important;
+}
+
+body .ymct-global-cta__icon .ymct-arrow-mark {
+	display: block !important;
+	position: static !important;
+	width: var(--ymct-cta-arrow) !important;
+	height: var(--ymct-cta-arrow) !important;
+	min-width: var(--ymct-cta-arrow) !important;
+	min-height: var(--ymct-cta-arrow) !important;
+	max-width: var(--ymct-cta-arrow) !important;
+	max-height: var(--ymct-cta-arrow) !important;
+	transform: none !important;
+	filter: none !important;
+	color: currentColor !important;
+}
+
+@media (max-width: 767px) {
+	body .ymct-global-cta {
+		padding: var(--ymct-cta-pad-mobile) !important;
+	}
+}
